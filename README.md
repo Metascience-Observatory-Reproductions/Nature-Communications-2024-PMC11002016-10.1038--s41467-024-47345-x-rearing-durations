@@ -12,6 +12,10 @@
 
 Gau Y.-T. A., Hsu E. T., Cha R. J., Pak R. W., Looger L. L., Kang J. U., Bergles D. E. "Multicore fiber optic imaging reveals that astrocyte calcium activity in the mouse cerebral cortex is modulated by internal motivational state." *Nature Communications* 2024; 15: 3039. [doi:10.1038/s41467-024-47345-x](https://doi.org/10.1038/s41467-024-47345-x) · [Europe PMC](https://europepmc.org/article/PMC/PMC11002016).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data workbook (`41467_2024_47345_MOESM3_ESM.xlsx`), sheet `Fig. 5e`, has three columns for 120 rearing events: `Duration`, `Height` and `Ca2+`. `fig5e.csv` transcribes it. The Fig. 5 caption (panel e) says: "Transient magnitude was not correlated with duration of the rearing event". The Results say the "amplitude of the GCaMP fluorescence rise was not obviously correlated with either the duration of the rearing event" (Fig. 5e), and that "rearing events followed a relatively consistent time course lasting 1.53 ± 0.07 s (n = 120)". The Methods (Behavior analysis) say the authors "estimated rearing onset, offset & duration". The Data availability statement says "The source data are provided in the Source Data file." The caption ends "Source data are provided as a Source Data file." The paper does not mention adding random values to durations; a search of the text for jitter, simulated, synthetic, seed and hypothetical finds nothing relevant.
@@ -157,7 +161,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "These studies were supported by grants from the National Institutes of Health (NS050274; MH100024; and MH083728) and a Discovery Award from The Johns Hopkins University to D.E.B."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
