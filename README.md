@@ -67,7 +67,7 @@ Selected rows of `compare.csv` (all 120 rows are there). Generated values are ro
 
 ## Not explained
 
-- **`Height` and `Ca2+`.** Not reproduced by any indexed generator or seed (`screen/height_ca_screen.log`). Neither was examined further.
+- **`Height` and `Ca2+`.** Not reproduced by any indexed generator or seed (the screen's log). Neither was examined further.
 - **Why the draws were added.** Possible reasons include spreading overlapping points in a scatter plot, or a display step that was kept in the source data. Neither is stated in the paper.
 - **The first 3480 draws.** No other column or sheet in the workbook matched the stream in the search made (columns of 8 or more values, whole-number steps plus scaled draws, first 60,000 draws; `search_jitter.py`, `screen/jitter_search_output.txt`).
 - **The text's mean.** 1.53 versus the whole parts' 1.546 (1.55 rounded) is a small difference; the Source Data file may differ from the data behind the text.
